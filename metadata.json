@@ -1,0 +1,8 @@
+{
+  "name": "Prever - Gestão e Extração de Férias_1.4",
+  "description": "Sistema completo de governança e controle de férias com portal de escolha inicial entre Sistema Web e Sistema Mobile 100% otimizado para smartphones, extração por IA Gemini, matriz de Farol de Férias, gestão de passivos CLT e relatórios PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
